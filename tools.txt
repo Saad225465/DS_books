@@ -1,0 +1,63 @@
+Name of model
+
+Usage
+
+Link
+
+Data Robot
+
+A simple tool useful for data analysis and model building operations
+
+https://www.datarobot.com/
+
+Mostly.AI
+
+Synthetic data generation
+
+https://mostly.ai/
+
+ChatGPT
+
+GPT based model used for text and code generation based on natural language queries
+
+https://openai.com/chatgpt
+
+DB Sensei
+
+Generate SQL queries for databases using natural language queries
+
+https://dbsensei.com/
+
+# 5 (https://hal9.com/) for create insight
+# 6 (Generative AI tools like Akkio (
+https://www.akkio.com/
+) and Columns AI (
+https://column
+ featured in the videos are currently not offering a free trial. )
+# 7 (Zoho Analytics)( Click www.zoho.com/analytics/)
+
+# datarobot,datacluon,h2o driverless,goole vertex ai,amazon sage marker autopilot,
+Name of model
+
+Usage
+
+Link
+
+Hal9
+
+EDA tool to identify key insights on data
+
+https://www.hal9.com/
+
+Columns.ai
+
+Data visualization tool to create useful charts
+
+https://columns.ai/
+
+Akkio
+
+Data visualization tool to create data plots like regression plots, box plots, correlation heatmaps, and so on
+
+https://www.akkio.com/
+
